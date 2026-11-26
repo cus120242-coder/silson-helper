@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>보험청구 마감 도우미</title>
+  <meta name="description" content="실손보험 청구 마감일과 청구 여부를 챙겨 주는 앱. 데이터는 내 기기에만 저장돼요.">
+  <meta name="theme-color" content="#1f5fbf">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>🩺 보험청구 마감 도우미</h1>
+    <label class="switch"><input type="checkbox" id="hideDx"> 병명 가리기</label>
+  </header>
+  <nav class="tabs" id="tabs">
+    <button data-tab="home">마감 임박</button>
+    <button data-tab="records">전체 기록</button>
+    <button data-tab="add">기록 넣기</button>
+    <button data-tab="print">인쇄</button>
+    <button data-tab="settings">가족·설정</button>
+    <button data-tab="help">도움말</button>
+  </nav>
+  <main id="view"></main>
+  <footer class="foot">🔒 기록은 이 기기(브라우저)에만 저장돼요. 외부로 보내지 않아요.</footer>
+
+  <dialog id="dlg"><form method="dialog" id="dlgForm"></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="printArea"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

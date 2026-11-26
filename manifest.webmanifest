@@ -1,0 +1,12 @@
+{
+  "name": "보험청구 마감 도우미",
+  "short_name": "청구마감",
+  "description": "실손보험 청구 마감일과 청구 여부를 챙겨 주는 앱",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1f5fbf",
+  "lang": "ko",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
